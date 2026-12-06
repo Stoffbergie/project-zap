@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { Github } from "lucide-react";
 import { useAppAuth } from "@/shared";
+import { GithubIcon } from "./GithubIcon";
 
 export function CTA() {
 	const { signIn } = useAppAuth();
@@ -62,7 +62,7 @@ export function CTA() {
 						rel="noopener noreferrer"
 						className="inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/10 px-4 py-2 text-sm font-medium text-white hover:bg-white/20 transition-colors"
 					>
-						<Github className="h-4 w-4" />
+						<GithubIcon className="h-4 w-4" />
 						View on GitHub
 					</a>
 				</motion.div>

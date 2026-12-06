@@ -1,8 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { AnimatePresence, motion } from "framer-motion";
-import { Github, LayoutDashboard, Menu, X } from "lucide-react";
+import { LayoutDashboard, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useAppAuth } from "@/shared";
+import { GithubIcon } from "./GithubIcon";
 import { LogoBrand } from "./Logo";
 
 const navLinks = [
@@ -57,7 +58,7 @@ export function Header() {
 						rel="noopener noreferrer"
 						className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5 text-sm font-medium text-card-foreground hover:bg-accent transition-colors"
 					>
-						<Github className="h-4 w-4" />
+						<GithubIcon className="h-4 w-4" />
 						<span className="hidden xl:inline">GitHub</span>
 					</a>
 
@@ -145,7 +146,7 @@ export function Header() {
 									rel="noopener noreferrer"
 									className="flex items-center justify-center gap-2 rounded-md border border-border py-2.5 text-sm font-medium text-card-foreground"
 								>
-									<Github className="h-4 w-4" />
+									<GithubIcon className="h-4 w-4" />
 									GitHub
 								</a>
 

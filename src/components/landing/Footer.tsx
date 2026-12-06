@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Github, Heart, Mail, Twitter } from "lucide-react";
+import { Heart, Mail } from "lucide-react";
+import { GithubIcon } from "./GithubIcon";
 import { LogoBrand } from "./Logo";
 
 const footerLinks = {
@@ -25,11 +26,10 @@ const footerLinks = {
 
 const socialLinks = [
 	{
-		icon: Github,
+		icon: GithubIcon,
 		href: "https://github.com/Stoffberg/project-zap",
 		label: "GitHub",
 	},
-	{ icon: Twitter, href: "#", label: "Twitter" },
 	{ icon: Mail, href: "#", label: "Email" },
 ];
 
