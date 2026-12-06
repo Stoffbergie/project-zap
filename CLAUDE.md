@@ -7,7 +7,7 @@
 ```bash
 bun install          # Install dependencies
 bun dev              # Start dev server
-bun build            # Production build
+bun run build        # Production build (`bun build` is Bun's bundler)
 bun run typecheck    # Type check
 bun run lint         # Lint with auto-fix
 bun run check        # Lint + format with auto-fix
