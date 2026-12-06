@@ -19,8 +19,8 @@ export function CTA() {
 			<div className="relative mx-auto max-w-4xl text-center">
 				{/* Heading */}
 				<motion.h2
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					transition={{ duration: 0.5 }}
 					className="text-4xl font-bold text-white md:text-5xl"
@@ -30,11 +30,11 @@ export function CTA() {
 
 				{/* Description */}
 				<motion.p
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					transition={{ duration: 0.5, delay: 0.1 }}
-					className="mt-6 text-lg text-white/80 max-w-2xl mx-auto"
+					className="mt-6 text-lg text-white/90 max-w-2xl mx-auto"
 				>
 					Clone the repo. Start building. Ship something real with a
 					production-ready stack. No excuses.
@@ -42,8 +42,8 @@ export function CTA() {
 
 				{/* CTA Buttons */}
 				<motion.div
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					transition={{ duration: 0.5, delay: 0.2 }}
 					className="mt-10 flex flex-wrap items-center justify-center gap-4"
@@ -57,7 +57,7 @@ export function CTA() {
 					</button>
 
 					<a
-						href="https://github.com/Stoffberg/project-zap"
+						href="https://github.com/Stoffbergie/project-zap"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/10 px-4 py-2 text-sm font-medium text-white hover:bg-white/20 transition-colors"

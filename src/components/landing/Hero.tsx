@@ -24,7 +24,7 @@ export function Hero() {
 					</h1>
 
 					{/* Description */}
-					<p className="mb-10 text-lg text-muted-foreground leading-relaxed">
+					<p className="mx-auto mb-10 max-w-2xl text-lg text-muted-foreground leading-relaxed">
 						I got tired of starter repos with outdated commands, broken configs,
 						and tools that AI can't help with. So I built what actually works
 						for me, a modern stack with{" "}
@@ -47,7 +47,7 @@ export function Hero() {
 						</button>
 
 						<a
-							href="https://github.com"
+							href="https://github.com/Stoffbergie/project-zap"
 							target="_blank"
 							rel="noopener noreferrer"
 							className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-4 py-2 text-sm font-medium text-card-foreground hover:bg-accent transition-colors"
