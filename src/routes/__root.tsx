@@ -46,7 +46,6 @@ const themeScript = `
 `;
 
 export const Route = createRootRoute({
-	ssr: false,
 	head: () => ({
 		meta: [
 			{
@@ -143,7 +142,6 @@ function RootShell({ children }: { children: React.ReactNode }) {
 	);
 }
 
-// Root component is client-rendered (ssr: false)
 function RootComponent() {
 	return (
 		<ThemeProvider>

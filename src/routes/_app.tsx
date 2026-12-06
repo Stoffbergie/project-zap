@@ -7,6 +7,7 @@ import { AppShell as MobileAppShell } from "@/mobile";
 import { useMobile } from "@/shared";
 
 export const Route = createFileRoute("/_app")({
+	ssr: false,
 	component: AppLayoutRoute,
 });
 
