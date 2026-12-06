@@ -57,6 +57,7 @@ export function Footer() {
 								<a
 									key={social.label}
 									href={social.href}
+									aria-label={social.label}
 									target="_blank"
 									rel="noopener noreferrer"
 									className="flex h-9 w-9 items-center justify-center rounded-md bg-background border border-border text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"

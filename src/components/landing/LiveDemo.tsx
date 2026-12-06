@@ -58,50 +58,76 @@ export function LiveDemo() {
 							</div>
 							<pre className="p-4 text-sm overflow-x-auto">
 								<code className="text-muted-foreground">
-									<span className="text-violet-700">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Define your schema"}
 									</span>
 									{"\n"}
 									{"export default "}
-									<span className="text-amber-700">defineSchema</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										defineSchema
+									</span>
 									{"({\n"}
 									{"  grid: "}
-									<span className="text-amber-700">defineTable</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										defineTable
+									</span>
 									{"({\n"}
 									{"    row: "}
-									<span className="text-emerald-700">v.number</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.number
+									</span>
 									{"(),\n"}
 									{"    col: "}
-									<span className="text-emerald-700">v.number</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.number
+									</span>
 									{"(),\n"}
 									{"    checked: "}
-									<span className="text-emerald-700">v.boolean</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.boolean
+									</span>
 									{"(),\n"}
 									{"  }),\n"}
 									{"});\n\n"}
-									<span className="text-violet-700">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Query - auto-updates in real-time"}
 									</span>
 									{"\n"}
-									<span className="text-blue-700">const</span>
+									<span className="text-blue-700 dark:text-blue-500">
+										const
+									</span>
 									{" cells = "}
-									<span className="text-amber-700">useQuery</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										useQuery
+									</span>
 									{"(api.grid.get);\n\n"}
-									<span className="text-violet-700">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Mutation - syncs to all clients"}
 									</span>
 									{"\n"}
-									<span className="text-blue-700">const</span>
+									<span className="text-blue-700 dark:text-blue-500">
+										const
+									</span>
 									{" toggle = "}
-									<span className="text-amber-700">useMutation</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										useMutation
+									</span>
 									{"(api.grid.toggle);\n\n"}
-									<span className="text-violet-700">{"// Use it"}</span>
+									<span className="text-violet-700 dark:text-violet-500">
+										{"// Use it"}
+									</span>
 									{"\n"}
 									{"<"}
-									<span className="text-emerald-700">button</span>{" "}
-									<span className="text-sky-700">onClick</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										button
+									</span>{" "}
+									<span className="text-sky-700 dark:text-sky-400">
+										onClick
+									</span>
 									{"={() => "}
-									<span className="text-amber-700">toggle</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										toggle
+									</span>
 									{"({ row, col })} />\n"}
 								</code>
 							</pre>
