@@ -11,35 +11,20 @@ export function Hero() {
 			<div className="relative mx-auto max-w-7xl">
 				<div className="mx-auto max-w-3xl text-center">
 					{/* Badge */}
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.5 }}
-						className="mb-6 inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5"
-					>
+					<div className="mb-6 inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5">
 						<span className="text-sm font-medium text-muted-foreground">
 							A Get Shit Done Starter
 						</span>
-					</motion.div>
+					</div>
 
 					{/* Heading */}
-					<motion.h1
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.5, delay: 0.1 }}
-						className="mb-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl"
-					>
+					<h1 className="mb-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
 						Stop Debugging Starters.{" "}
 						<span className="text-violet-600">Start Building.</span>
-					</motion.h1>
+					</h1>
 
 					{/* Description */}
-					<motion.p
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.5, delay: 0.2 }}
-						className="mb-10 text-lg text-muted-foreground leading-relaxed"
-					>
+					<p className="mb-10 text-lg text-muted-foreground leading-relaxed">
 						I got tired of starter repos with outdated commands, broken configs,
 						and tools that AI can't help with. So I built what actually works
 						for me, a modern stack with{" "}
@@ -49,15 +34,10 @@ export function Hero() {
 						, <span className="font-semibold text-foreground">Convex</span>, and{" "}
 						<span className="font-semibold text-foreground">WorkOS</span>. Clone
 						it. Ship something real.
-					</motion.p>
+					</p>
 
 					{/* CTA Buttons */}
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.5, delay: 0.3 }}
-						className="flex flex-wrap items-center justify-center gap-4"
-					>
+					<div className="flex flex-wrap items-center justify-center gap-4">
 						<button
 							type="button"
 							onClick={() => signIn()}
@@ -75,7 +55,7 @@ export function Hero() {
 							<GithubIcon className="h-4 w-4" />
 							View on GitHub
 						</a>
-					</motion.div>
+					</div>
 				</div>
 
 				{/* Dashboard Preview */}
