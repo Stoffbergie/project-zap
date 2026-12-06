@@ -46,16 +46,14 @@ const features = [
 	},
 	{
 		title: "Developer Experience",
-		description:
-			"Hot reload, TypeScript, ESLint, and Prettier configured out of the box.",
+		description: "Hot reload, TypeScript and Biome configured out of the box.",
 		icon: Code2,
 	},
 ];
 
 const container = {
-	hidden: { opacity: 0 },
+	hidden: {},
 	show: {
-		opacity: 1,
 		transition: {
 			staggerChildren: 0.1,
 		},
@@ -63,8 +61,8 @@ const container = {
 };
 
 const item = {
-	hidden: { opacity: 0, y: 20 },
-	show: { opacity: 1, y: 0 },
+	hidden: { y: 20 },
+	show: { y: 0 },
 };
 
 export function Features() {
@@ -77,13 +75,13 @@ export function Features() {
 				{/* Header */}
 				<div className="mb-16 flex flex-col md:flex-row md:items-end md:justify-between">
 					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						whileInView={{ opacity: 1, y: 0 }}
+						initial={{ y: 20 }}
+						whileInView={{ y: 0 }}
 						viewport={{ once: true }}
 					>
 						<motion.span
-							initial={{ opacity: 0, scale: 0.9 }}
-							whileInView={{ opacity: 1, scale: 1 }}
+							initial={{ scale: 0.9 }}
+							whileInView={{ scale: 1 }}
 							viewport={{ once: true }}
 							className="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 mb-4"
 						>
@@ -99,8 +97,8 @@ export function Features() {
 					</motion.div>
 
 					<motion.div
-						initial={{ opacity: 0, x: 20 }}
-						whileInView={{ opacity: 1, x: 0 }}
+						initial={{ x: 20 }}
+						whileInView={{ x: 0 }}
 						viewport={{ once: true }}
 						className="mt-6 md:mt-0"
 					>
@@ -141,7 +139,7 @@ export function Features() {
 										<h3 className="mb-4 text-2xl font-bold">
 											Instant Data Sync Across All Clients
 										</h3>
-										<p className="text-white/80 leading-relaxed">
+										<p className="text-white/90 leading-relaxed text-pretty">
 											{feature.description}
 										</p>
 									</div>

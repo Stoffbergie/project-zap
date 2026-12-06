@@ -180,8 +180,8 @@ export function TechStack() {
 		>
 			<div className="relative mx-auto max-w-7xl px-6">
 				<motion.p
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					className="mb-10 text-center text-sm font-semibold tracking-widest text-muted-foreground uppercase"
 				>
@@ -195,8 +195,8 @@ export function TechStack() {
 							href={tech.url}
 							target="_blank"
 							rel="noopener noreferrer"
-							initial={{ opacity: 0, y: 20 }}
-							whileInView={{ opacity: 1, y: 0 }}
+							initial={{ y: 20 }}
+							whileInView={{ y: 0 }}
 							viewport={{ once: true }}
 							transition={{ delay: index * 0.1 }}
 							className="group flex items-center gap-3 rounded-md border border-border bg-card px-4 py-2.5 transition-colors hover:bg-accent"

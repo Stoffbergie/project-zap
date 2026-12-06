@@ -12,14 +12,14 @@ export function LiveDemo() {
 			<div className="mx-auto max-w-7xl">
 				{/* Header */}
 				<motion.div
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					className="text-center mb-16"
 				>
 					<motion.span
-						initial={{ opacity: 0, scale: 0.9 }}
-						whileInView={{ opacity: 1, scale: 1 }}
+						initial={{ scale: 0.9 }}
+						whileInView={{ scale: 1 }}
 						viewport={{ once: true }}
 						className="inline-flex items-center gap-2 text-sm font-semibold text-violet-600 mb-4"
 					>
@@ -29,7 +29,7 @@ export function LiveDemo() {
 					<h2 className="text-4xl font-bold text-foreground md:text-5xl">
 						See Convex in Action
 					</h2>
-					<p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+					<p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
 						This demo is live, data syncs in real-time across all visitors. Try
 						opening in multiple tabs!
 					</p>
@@ -39,10 +39,11 @@ export function LiveDemo() {
 				<div className="grid gap-8 lg:grid-cols-2 items-start">
 					{/* Code Snippet */}
 					<motion.div
-						initial={{ opacity: 0, x: -20 }}
-						whileInView={{ opacity: 1, x: 0 }}
+						initial={{ y: 20 }}
+						whileInView={{ y: 0 }}
 						viewport={{ once: true }}
 						transition={{ delay: 0.2 }}
+						className="min-w-0"
 					>
 						<div className="rounded-lg border border-border bg-card overflow-hidden">
 							<div className="flex items-center gap-2 border-b border-border bg-muted px-4 py-3">
@@ -57,50 +58,76 @@ export function LiveDemo() {
 							</div>
 							<pre className="p-4 text-sm overflow-x-auto">
 								<code className="text-muted-foreground">
-									<span className="text-violet-500">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Define your schema"}
 									</span>
 									{"\n"}
 									{"export default "}
-									<span className="text-amber-500">defineSchema</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										defineSchema
+									</span>
 									{"({\n"}
 									{"  grid: "}
-									<span className="text-amber-500">defineTable</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										defineTable
+									</span>
 									{"({\n"}
 									{"    row: "}
-									<span className="text-emerald-500">v.number</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.number
+									</span>
 									{"(),\n"}
 									{"    col: "}
-									<span className="text-emerald-500">v.number</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.number
+									</span>
 									{"(),\n"}
 									{"    checked: "}
-									<span className="text-emerald-500">v.boolean</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										v.boolean
+									</span>
 									{"(),\n"}
 									{"  }),\n"}
 									{"});\n\n"}
-									<span className="text-violet-500">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Query - auto-updates in real-time"}
 									</span>
 									{"\n"}
-									<span className="text-blue-500">const</span>
+									<span className="text-blue-700 dark:text-blue-500">
+										const
+									</span>
 									{" cells = "}
-									<span className="text-amber-500">useQuery</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										useQuery
+									</span>
 									{"(api.grid.get);\n\n"}
-									<span className="text-violet-500">
+									<span className="text-violet-700 dark:text-violet-500">
 										{"// Mutation - syncs to all clients"}
 									</span>
 									{"\n"}
-									<span className="text-blue-500">const</span>
+									<span className="text-blue-700 dark:text-blue-500">
+										const
+									</span>
 									{" toggle = "}
-									<span className="text-amber-500">useMutation</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										useMutation
+									</span>
 									{"(api.grid.toggle);\n\n"}
-									<span className="text-violet-500">{"// Use it"}</span>
+									<span className="text-violet-700 dark:text-violet-500">
+										{"// Use it"}
+									</span>
 									{"\n"}
 									{"<"}
-									<span className="text-emerald-500">button</span>{" "}
-									<span className="text-sky-400">onClick</span>
+									<span className="text-emerald-700 dark:text-emerald-500">
+										button
+									</span>{" "}
+									<span className="text-sky-700 dark:text-sky-400">
+										onClick
+									</span>
 									{"={() => "}
-									<span className="text-amber-500">toggle</span>
+									<span className="text-amber-700 dark:text-amber-500">
+										toggle
+									</span>
 									{"({ row, col })} />\n"}
 								</code>
 							</pre>
@@ -113,10 +140,11 @@ export function LiveDemo() {
 
 					{/* Live Demo */}
 					<motion.div
-						initial={{ opacity: 0, x: 20 }}
-						whileInView={{ opacity: 1, x: 0 }}
+						initial={{ y: 20 }}
+						whileInView={{ y: 0 }}
 						viewport={{ once: true }}
 						transition={{ delay: 0.3 }}
+						className="min-w-0"
 					>
 						<div className="rounded-lg border border-border bg-card p-8">
 							<CheckboxGridDemo />
@@ -126,8 +154,8 @@ export function LiveDemo() {
 
 				{/* Features */}
 				<motion.div
-					initial={{ opacity: 0, y: 20 }}
-					whileInView={{ opacity: 1, y: 0 }}
+					initial={{ y: 20 }}
+					whileInView={{ y: 0 }}
 					viewport={{ once: true }}
 					transition={{ delay: 0.4 }}
 					className="mt-16 grid gap-8 md:grid-cols-3"
@@ -151,8 +179,8 @@ export function LiveDemo() {
 					].map((feature, index) => (
 						<motion.div
 							key={feature.title}
-							initial={{ opacity: 0, y: 20 }}
-							whileInView={{ opacity: 1, y: 0 }}
+							initial={{ y: 20 }}
+							whileInView={{ y: 0 }}
 							viewport={{ once: true }}
 							transition={{ delay: 0.5 + index * 0.1 }}
 							className="text-center"

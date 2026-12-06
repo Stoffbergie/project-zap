@@ -53,9 +53,10 @@ export function Header() {
 				{/* Desktop Auth Buttons */}
 				<div className="hidden lg:flex items-center justify-end gap-3">
 					<a
-						href="https://github.com/Stoffberg/project-zap"
+						href="https://github.com/Stoffbergie/project-zap"
 						target="_blank"
 						rel="noopener noreferrer"
+						aria-label="GitHub"
 						className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-1.5 text-sm font-medium text-card-foreground hover:bg-accent transition-colors"
 					>
 						<GithubIcon className="h-4 w-4" />
@@ -107,6 +108,8 @@ export function Header() {
 				<button
 					type="button"
 					onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+					aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+					aria-expanded={mobileMenuOpen}
 					className="lg:hidden relative z-10 justify-self-end p-2 text-muted-foreground hover:text-foreground rounded-md hover:bg-accent transition-colors"
 				>
 					{mobileMenuOpen ? (
@@ -141,7 +144,7 @@ export function Header() {
 
 							<div className="mt-4 flex flex-col gap-3 pt-2">
 								<a
-									href="https://github.com/Stoffberg/project-zap"
+									href="https://github.com/Stoffbergie/project-zap"
 									target="_blank"
 									rel="noopener noreferrer"
 									className="flex items-center justify-center gap-2 rounded-md border border-border py-2.5 text-sm font-medium text-card-foreground"

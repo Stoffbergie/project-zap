@@ -17,7 +17,7 @@ const footerLinks = {
 		{ label: "Changelog", href: "#" },
 	],
 	community: [
-		{ label: "GitHub", href: "https://github.com/Stoffberg/project-zap" },
+		{ label: "GitHub", href: "https://github.com/Stoffbergie/project-zap" },
 		{ label: "Discord", href: "#" },
 		{ label: "Twitter", href: "#" },
 		{ label: "Blog", href: "#" },
@@ -27,7 +27,7 @@ const footerLinks = {
 const socialLinks = [
 	{
 		icon: GithubIcon,
-		href: "https://github.com/Stoffberg/project-zap",
+		href: "https://github.com/Stoffbergie/project-zap",
 		label: "GitHub",
 	},
 	{ icon: Mail, href: "#", label: "Email" },
@@ -40,13 +40,13 @@ export function Footer() {
 				<div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
 					{/* Brand Section */}
 					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						whileInView={{ opacity: 1, y: 0 }}
+						initial={{ y: 20 }}
+						whileInView={{ y: 0 }}
 						viewport={{ once: true }}
 						className="lg:col-span-2"
 					>
 						<LogoBrand className="mb-6" />
-						<p className="text-muted-foreground max-w-xs leading-relaxed">
+						<p className="text-muted-foreground max-w-xs leading-relaxed text-pretty">
 							Stop overthinking. Start building. A production-ready stack so you
 							can ship faster.
 						</p>
@@ -57,6 +57,7 @@ export function Footer() {
 								<a
 									key={social.label}
 									href={social.href}
+									aria-label={social.label}
 									target="_blank"
 									rel="noopener noreferrer"
 									className="flex h-9 w-9 items-center justify-center rounded-md bg-background border border-border text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
@@ -71,8 +72,8 @@ export function Footer() {
 					{Object.entries(footerLinks).map(([title, links], sectionIndex) => (
 						<motion.div
 							key={title}
-							initial={{ opacity: 0, y: 20 }}
-							whileInView={{ opacity: 1, y: 0 }}
+							initial={{ y: 20 }}
+							whileInView={{ y: 0 }}
 							viewport={{ once: true }}
 							transition={{ delay: sectionIndex * 0.1 }}
 						>
@@ -97,8 +98,6 @@ export function Footer() {
 
 				{/* Bottom Section */}
 				<motion.div
-					initial={{ opacity: 0 }}
-					whileInView={{ opacity: 1 }}
 					viewport={{ once: true }}
 					className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row"
 				>
