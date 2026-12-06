@@ -100,7 +100,7 @@ export function DatePicker({
 						if (maxDate && day > maxDate) return true;
 						return false;
 					}}
-					initialFocus
+					autoFocus
 				/>
 			</PopoverContent>
 		</Popover>
@@ -193,7 +193,7 @@ export function DateRangePicker({
 						if (maxDate && day > maxDate) return true;
 						return false;
 					}}
-					initialFocus
+					autoFocus
 				/>
 			</PopoverContent>
 		</Popover>
@@ -309,7 +309,7 @@ export function DatePickerWithPresets({
 						if (maxDate && day > maxDate) return true;
 						return false;
 					}}
-					initialFocus
+					autoFocus
 				/>
 			</PopoverContent>
 		</Popover>

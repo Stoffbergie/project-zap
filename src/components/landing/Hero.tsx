@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import { Github } from "lucide-react";
 import { useAppAuth } from "@/shared";
 import { DashboardPreview } from "./DashboardPreview";
+import { GithubIcon } from "./GithubIcon";
 
 export function Hero() {
 	const { signIn } = useAppAuth();
@@ -72,7 +72,7 @@ export function Hero() {
 							rel="noopener noreferrer"
 							className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-4 py-2 text-sm font-medium text-card-foreground hover:bg-accent transition-colors"
 						>
-							<Github className="h-4 w-4" />
+							<GithubIcon className="h-4 w-4" />
 							View on GitHub
 						</a>
 					</motion.div>
