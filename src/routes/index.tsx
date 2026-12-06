@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { MotionConfig } from "framer-motion";
 import { CTA } from "../components/landing/CTA";
 import { Features } from "../components/landing/Features";
 import { Footer } from "../components/landing/Footer";
@@ -13,16 +14,18 @@ export const Route = createFileRoute("/")({
 
 function LandingPage() {
 	return (
-		<div className="h-screen overflow-y-auto bg-white">
-			<Header />
-			<main>
-				<Hero />
-				<TechStack />
-				<Features />
-				<LiveDemo />
-				<CTA />
-			</main>
-			<Footer />
-		</div>
+		<MotionConfig reducedMotion="user">
+			<div className="h-screen overflow-y-auto bg-white">
+				<Header />
+				<main>
+					<Hero />
+					<TechStack />
+					<Features />
+					<LiveDemo />
+					<CTA />
+				</main>
+				<Footer />
+			</div>
+		</MotionConfig>
 	);
 }
