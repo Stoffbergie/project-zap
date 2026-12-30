@@ -1,14 +1,17 @@
 import {
-	type ColumnDef,
 	flexRender,
-	getCoreRowModel,
-	getSortedRowModel,
 	type PaginationState,
+	type RowData,
 	type RowSelectionState,
 	type SortingState,
-	useReactTable,
-	type VisibilityState,
+	type ColumnVisibilityState as VisibilityState,
 } from "@tanstack/react-table";
+import {
+	type LegacyColumnDef as ColumnDef,
+	getCoreRowModel,
+	getSortedRowModel,
+	useLegacyTable,
+} from "@tanstack/react-table/legacy";
 import { usePaginatedQuery, useQuery } from "convex/react";
 import type { FunctionReference, PaginationResult } from "convex/server";
 import {
@@ -55,7 +58,7 @@ import { cn } from "@/lib/utils";
 // TYPES
 // ============================================
 
-interface ServerDataTableProps<TData, TValue> {
+interface ServerDataTableProps<TData extends RowData, TValue> {
 	/** Column definitions */
 	columns: ColumnDef<TData, TValue>[];
 	/** Convex paginated query */
@@ -101,7 +104,7 @@ interface ServerDataTableProps<TData, TValue> {
 // COMPONENT
 // ============================================
 
-export function ServerDataTable<TData, TValue>({
+export function ServerDataTable<TData extends RowData, TValue>({
 	columns,
 	query,
 	countQuery,
@@ -236,9 +239,9 @@ export function ServerDataTable<TData, TValue>({
 	const displayData = stableData.length > 0 ? stableData : pageData;
 
 	// Create table instance
-	const table = useReactTable({
+	const table = useLegacyTable({
 		data: displayData,
-		columns: columnsWithSelection,
+		columns: columnsWithSelection as ColumnDef<TData, unknown>[],
 		getCoreRowModel: getCoreRowModel(),
 		getSortedRowModel: getSortedRowModel(),
 		manualPagination: true,
