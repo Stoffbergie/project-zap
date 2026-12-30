@@ -1,17 +1,20 @@
 import {
-	type ColumnDef,
 	type ColumnFiltersState,
 	flexRender,
+	type PaginationState,
+	type RowData,
+	type RowSelectionState,
+	type SortingState,
+	type ColumnVisibilityState as VisibilityState,
+} from "@tanstack/react-table";
+import {
+	type LegacyColumnDef as ColumnDef,
 	getCoreRowModel,
 	getFilteredRowModel,
 	getPaginationRowModel,
 	getSortedRowModel,
-	type PaginationState,
-	type RowSelectionState,
-	type SortingState,
-	useReactTable,
-	type VisibilityState,
-} from "@tanstack/react-table";
+	useLegacyTable,
+} from "@tanstack/react-table/legacy";
 import {
 	ArrowDown,
 	ArrowUp,
@@ -414,7 +417,7 @@ function DataTableToolbar({
 // MAIN DATA TABLE COMPONENT
 // ============================================
 
-interface DataTableProps<TData, TValue> {
+interface DataTableProps<TData extends RowData, TValue> {
 	/** Column definitions */
 	columns: ColumnDef<TData, TValue>[];
 	/** Table data */
@@ -472,7 +475,7 @@ interface DataTableProps<TData, TValue> {
  *   enableRowSelection
  * />
  */
-function DataTable<TData, TValue>({
+function DataTable<TData extends RowData, TValue>({
 	columns,
 	data,
 	searchColumn,
@@ -532,9 +535,9 @@ function DataTable<TData, TValue>({
 		return [selectionColumn, ...columns];
 	}, [columns, enableRowSelection]);
 
-	const table = useReactTable({
+	const table = useLegacyTable({
 		data,
-		columns: columnsWithSelection,
+		columns: columnsWithSelection as ColumnDef<TData, unknown>[],
 		getCoreRowModel: getCoreRowModel(),
 		getPaginationRowModel: enablePagination
 			? getPaginationRowModel()
@@ -558,6 +561,7 @@ function DataTable<TData, TValue>({
 		},
 		initialState: {
 			pagination: {
+				pageIndex: 0,
 				pageSize: initialPageSize,
 			},
 		},
