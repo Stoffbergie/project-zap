@@ -1,3 +1,4 @@
 {
+	"installCommand": "rm -rf node_modules && bun install",
 	"regions": ["cpt1"]
 }
